@@ -126,5 +126,4 @@ $layout_defs["gt_gameshow"]["subpanel_setup"]["gt_hauky_gt_gameshow"] = array (
       'widget_class' => 'SubPanelTopButtonQuickCreate',
     ),
   ),
-);
-`
+);`
