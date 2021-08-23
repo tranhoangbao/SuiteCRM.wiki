@@ -16,7 +16,7 @@ custom/include/language/en_us.lang.php
         'gt_sx_gameshow' => 'Sản xuất GameShow',
     );
 
-    `?>`
+    ?>
 
 2. Create custom flex relate field
 Add in vardefs.php
