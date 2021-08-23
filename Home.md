@@ -89,41 +89,42 @@ Add in vardefs.php
 
 3. Add custom function
 Create custom/Extension/application/Ext/GetFlexRecords.php
-`<?php
+    `<?php
 
-if (!defined('sugarEntry') || !sugarEntry) {
-    die('Not A Valid Entry Point');
-}
-
-function getFlexRecords($params) {
-    $parentBean = $GLOBALS['app']->controller->bean;
-    $flexBean = BeanFactory::getBean($params['module']);
-    $query = "SELECT $flexBean->table_name.*
+    if (!defined('sugarEntry') || !sugarEntry) {
+        die('Not A Valid Entry Point');
+    }
+    
+    function getFlexRecords($params) {
+        $parentBean = $GLOBALS['app']->controller->bean;
+        $flexBean = BeanFactory::getBean($params['module']);
+        $query = "SELECT $flexBean->table_name.*
                 FROM $flexBean->table_name
                WHERE $flexBean->table_name.deleted=0
                  AND $flexBean->table_name.parent_type = '$parentBean->module_name'
                  AND $flexBean->table_name.parent_id = '$parentBean->id'";
-    return $query;
-}`
+        return $query;
+    }`
 
 4. Add Sub-panel
 Create custom/Extension/modules/gt_gameshow/Ext/Layoutdefs
-`<?php
+    `<?php
 
-$layout_defs["gt_gameshow"]["subpanel_setup"]["gt_hauky_gt_gameshow"] = array (
-  'order' => 100,
-  'module' => 'gt_hauky',
-  'subpanel_name' => 'default',
-  'sort_order' => 'asc',
-  'sort_by' => 'id',
-  'title_key' => 'LBL_GT_HAUKY_GT_SX_GAMESHOW_TITLE',
-  'get_subpanel_data' => 'function:getFlexRecords',
-  'function_parameters' => array('import_function_file' => 'custom/Extension/application/Ext/GetFlexRecords.php', 'module' => 'gt_hauky'),
-  'top_buttons' =>
-  array (
-    0 =>
-    array (
-      'widget_class' => 'SubPanelTopButtonQuickCreate',
-    ),
-  ),
-);`
+    $layout_defs["gt_gameshow"]["subpanel_setup"]["gt_hauky_gt_gameshow"] = array (
+      'order' => 100,
+      'module' => 'gt_hauky',
+      'subpanel_name' => 'default',
+      'sort_order' => 'asc',
+      'sort_by' => 'id',
+      'title_key' => 'LBL_GT_HAUKY_GT_SX_GAMESHOW_TITLE',
+      'get_subpanel_data' => 'function:getFlexRecords',
+      'function_parameters' => array('import_function_file' => 'custom/Extension/application/Ext/GetFlexRecords.php', 'module' => 
+  'gt_hauky'),
+      'top_buttons' =>
+      array (
+        0 =>
+        array (
+          'widget_class' => 'SubPanelTopButtonQuickCreate',
+        ),
+      ),
+    );`
