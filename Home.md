@@ -17,8 +17,8 @@ custom/include/language/en_us.lang.php
 
 2. Create custom flex relate field
 Add in vardefs.php
-`
-  'parent_name' =>
+
+  `'parent_name' =>
   array (
     'required' => false,
     'source' => 'non-db',
@@ -85,8 +85,8 @@ Add in vardefs.php
     'merge_filter' => 'disabled',
     'len' => 36,
     'size' => '20',
-  ),
-`
+  ),`
+
 3. Add custom function
 Create custom/Extension/application/Ext/GetFlexRecords.php
 `<?php
