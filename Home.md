@@ -1,9 +1,6 @@
 1.  Add modules dropdown
 custom/include/language/en_us.lang.php
 
-    `<?php test ?>`
-
-
 `<?php`
 
     GLOBALS['app_list_strings']['record_type_display_sanxuat'] = array(
