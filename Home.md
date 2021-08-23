@@ -4,7 +4,7 @@ custom/include/language/en_us.lang.php
     `<?php test ?>`
 
 
-`<?php
+`<?php`
 
     GLOBALS['app_list_strings']['record_type_display_sanxuat'] = array(
         'gt_chuongtrinh' => 'Sản xuất phim',
@@ -16,7 +16,7 @@ custom/include/language/en_us.lang.php
         'gt_sx_gameshow' => 'Sản xuất GameShow',
     );
 
-    ?>`
+    `?>`
 
 2. Create custom flex relate field
 Add in vardefs.php
