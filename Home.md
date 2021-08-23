@@ -1,15 +1,18 @@
 1.  Add modules dropdown
 custom/include/language/en_us.lang.php
-
+`php`
 `<?php
+
 GLOBALS['app_list_strings']['record_type_display_sanxuat'] = array(
         'gt_chuongtrinh' => 'Sản xuất phim',
         'gt_sx_gameshow' => 'Sản xuất GameShow',
     );
+
 $GLOBALS['app_list_strings']['parent_sanxuat'] = array(
         'gt_chuongtrinh' => 'Sản xuất phim',
         'gt_sx_gameshow' => 'Sản xuất GameShow',
     );
+
 ?>`
 
 2. Create custom flex relate field
