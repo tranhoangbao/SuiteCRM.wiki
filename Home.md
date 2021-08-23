@@ -1,7 +1,7 @@
 1.  Add modules dropdown
 custom/include/language/en_us.lang.php
 `php`
-`<?php
+    `<?php
 
 GLOBALS['app_list_strings']['record_type_display_sanxuat'] = array(
         'gt_chuongtrinh' => 'Sản xuất phim',
